@@ -1,3 +1,5 @@
+![STIG Tools Appliance UI: audit, remediate and track compliance of VCF 9.x](docs/images/social-card.png)
+
 # stig-tools-ui
 
 `stig-ui` is a web UI for VMware's STIG Tools Appliance. It audits VMware Cloud Foundation (VCF) 9.x systems against the STIG content on the
