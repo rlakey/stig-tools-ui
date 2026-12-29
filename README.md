@@ -21,13 +21,18 @@ This repository has the releases. [Download the latest one](https://github.com/r
 - **Track compliance** of each environment and target, with the history of every run.
 - **Remediate** with VMware's Ansible playbooks and PowerCLI scripts, for all rules, selected ones, or only those that failed.
 - **Control access** with VCF SSO or local accounts, four roles, and an audit log that shows if it was changed.
+- **Protect connections** with a FIPS 140-3 validated module.
 
 ![The Targets page: overall compliance of an environment, and each target with its latest results](docs/images/targets.png)
 
+## Requirements
+
+`stig-ui` runs only on the **VMware STIG Tools Appliance**. It isn't a standalone program: it uses the audit tools, the remediation tools and the
+STIG content that come with the appliance. The appliance isn't part of this project. For more information on how to get the appliance please reach out to your account team.
+
 ## Install or update
 
-You need the STIG Tools Appliance and its root password. Download these two files from the
-[latest release](https://github.com/rlakey/stig-tools-ui/releases/latest):
+Download these two files from the [latest release](https://github.com/rlakey/stig-tools-ui/releases/latest):
 
 - `stig-ui-v<version>-linux-amd64.tar.gz`
 - `SHA256SUMS`
@@ -37,7 +42,7 @@ that you downloaded:
 
 ```bash
 cd /root
-version=1.0.0
+version=1.0.1
 sha256sum -c --ignore-missing SHA256SUMS
 tar xzf stig-ui-v$version-linux-amd64.tar.gz
 cd stig-ui-v$version
@@ -86,7 +91,7 @@ The app also uses these files of the appliance:
 | `/usr/share/stigs/vcf/9.x/` | The STIG content. The app only reads it. |
 | `/etc/cap/docsite/cert.pem` and `key.pem` | The certificate for HTTPS. The app only reads them. |
 | `/etc/vmware/cap/product.info` | The version of the appliance. The app only reads it. |
-| `/etc/systemd/scripts/ip4save` | The saved firewall rules. If the firewall blocks the port, the first install opens TCP 8443 here. |
+| `/etc/systemd/scripts/ip4save` | The saved firewall rules. If the firewall blocks the port, the first install adds a rule for TCP 8443 here. |
 
 ### Data folder
 
