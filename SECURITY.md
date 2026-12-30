@@ -5,6 +5,8 @@
 Only the [latest release](https://github.com/rlakey/stig-tools-ui/releases/latest) gets security fixes. Release notes name the vulnerabilities that a
 version fixes and their severity.
 
+Support for this project is best effort. There is no commitment to answer a report or to fix a problem within a specific time.
+
 ## Report a vulnerability
 
 Don't open a public issue. Send an email to <rlakey81@outlook.com>, or use **Report a vulnerability** on the repository's **Security** tab if you
@@ -13,13 +15,7 @@ see it there.
 Say which version you use, what happens, how to repeat it, and what an attacker could do. Leave out passwords, keys, addresses of your systems and
 classified information.
 
-You can expect an answer within 3 working days. Confirmed vulnerabilities are fixed in a new release:
-
-| Severity | Fixed within |
-|---|---|
-| CAT I | 7 days |
-| CAT II | 30 days |
-| CAT III | 90 days |
+Reports are reviewed as time allows. If a vulnerability is fixed, the fix comes in a new release.
 
 Mistakes in the STIG content itself, such as the vendor's checks, playbooks and scripts, belong to
 <https://github.com/vmware/dod-compliance-and-automation>.
